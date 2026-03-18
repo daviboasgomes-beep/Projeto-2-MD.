@@ -11,7 +11,7 @@
 
     <header>
         <h1>Barbearia Alura</h1>
-        <img src="https://raw.githubusercontent.com/dgouvvea/Img/refs/heads/main/A/banner.jpg&quot; alt="">
+        <img src="https://raw.githubusercontent.com/dgouvvea/Img/refs/heads/main/A/banner.jpg; alt="">
     </header>
 
     <main>
@@ -31,3 +31,15 @@
                     </main>
 
 </body>
+<Div>
+    <Ul> 
+
+        <li>atendimento personalizado </li>
+        <li>organização privilgiada</li>
+        <li>proficionais capacitados </li>
+          <li>espaço amplo</li>
+    </Ul>
+</Div>
+
+
+
